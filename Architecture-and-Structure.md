@@ -1,4 +1,4 @@
-This page provides an overview of `JenkinsiOS`'s architecture and structure. Please feel free to refer to the source code or send us an email (<jenkinsios@mobilabsolutions.com>) for further inquiries. 
+This page provides an overview of `JenkinsiOS`'s architecture and structure. Please feel free to refer to the source code or send us an [email](mailto:jenkinsios@mobilabsolutions.com) for further inquiries. 
 
 When opening the project in Xcode, it becomes clear that it is organised into four parts that reflect their place in the MVC design paradigm.
 The project is organised into:
